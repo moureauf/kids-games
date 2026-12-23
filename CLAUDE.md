@@ -162,3 +162,7 @@ scripts/                  repo tooling
   `.claude/hooks/guard-owner.sh` blocks PR merges (also via `gh api`) and
   `review:*` labels.
 - Personal overrides go in `.claude/settings.local.json` (git-ignored).
+- `.claude/agents/reviewer.md`: the reviewer subagent (Opus, fresh
+  context). It checks a PR against its issue and this file, and posts one
+  verdict comment bound to the head commit. Keep its checklist in step
+  with the rules here.

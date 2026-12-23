@@ -258,6 +258,7 @@ Only the owner adds these labels.
 | `.claude/hooks/guard-main.sh` | Stops `git push` to `main`, and stops any push while `main` is checked out. |
 | `.claude/hooks/guard-owner.sh` | Stops PR merges (also through `gh api`) and `review:*` labels. Only the owner does these. Tested in `tests/unit/guard-owner.test.ts`. |
 | `.claude/skills/next-issue/` | The `/next-issue` workflow. |
+| `.claude/agents/reviewer.md` | The reviewer subagent. It posts a verdict comment that starts with `<!-- review-verdict sha=<head> verdict=<approve\|changes\|owner-check> -->`. |
 | `.claude/settings.local.json` | Your own settings. Git ignores this file. |
 
 ## Prevent merge conflicts
